@@ -1,0 +1,1 @@
+This page has been moved to [wiki:RunningOnWindows]. Please update the link pointing to this page.
